@@ -1,0 +1,26 @@
+[
+  {
+    "nome": "Marco",
+    "professione": "Ingegnere",
+    "eta": 35,
+    "vivo": true
+  },
+  {
+    "nome": "Anna",
+    "professione": "Medico",
+    "eta": 42,
+    "vivo": true
+  },
+  {
+    "nome": "Giovanni",
+    "professione": "Insegnante",
+    "eta": 28,
+    "vivo": true
+  },
+  {
+    "nome": "Francesca",
+    "professione": "Avvocato",
+    "eta": 50,
+    "vivo": false
+  }
+]
