@@ -1,3 +1,8 @@
+/**
+ * Card modello
+ * Non viene utilizzato in questo progetto, ma è un esempio di come si potrebbe strutturare un componente per visualizzare informazioni su persone.
+ * */
+
 import React from 'react';
 
 const Card = ({ data }) => {
